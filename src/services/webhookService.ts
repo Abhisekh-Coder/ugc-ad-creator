@@ -91,7 +91,7 @@ export async function generateUGCAd(
       success: false,
       error: {
         code: 'NETWORK_ERROR',
-        message: 'Could not reach the server. Make sure n8n is running at localhost:5678.',
+        message: `Could not reach the server. Check that n8n is running and accessible at: ${webhookUrl}`,
       },
     }
   }
